@@ -1,2 +1,2 @@
-# ROHIT-NEGI-CPP-DSA
+#CPP-DSA
 Lectures &amp; Homework
